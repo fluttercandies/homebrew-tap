@@ -11,23 +11,23 @@ class Dartq < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.40/dartq-0.1.40-macos-arm64.tar.gz"
-      sha256 "2af81b177668a8b289ba2704cf71dbfab9dea71e2cb4489b77600ae1c6b208e9"
+      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.41/dartq-0.1.41-macos-arm64.tar.gz"
+      sha256 "c7e6ea1858be827b7a21c99163b4e85b0ec1f98da805d86812fcf2ef829dfca9"
     end
     on_intel do
-      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.40/dartq-0.1.40-macos-x86_64.tar.gz"
-      sha256 "b0d41b6468dfe0d65240b625b72dc089a5fd55cfff5aef7c58ccc5c4d9d86b70"
+      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.41/dartq-0.1.41-macos-x86_64.tar.gz"
+      sha256 "9132c1c906c9fc8d55bf416906e356a66c576075873b9c0c1baeb59d05511029"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.40/dartq-0.1.40-linux-arm64.tar.gz"
-      sha256 "8e23fd31cf2163d17d48ada507db4fe67b271bb2acdf417462c1a059394c2f91"
+      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.41/dartq-0.1.41-linux-arm64.tar.gz"
+      sha256 "816eb38da7b03c4f9585c697711b4199f6c12cd240730f73c53068ce71daafa7"
     end
     on_intel do
-      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.40/dartq-0.1.40-linux-x86_64.tar.gz"
-      sha256 "cb4633b61205f95fb730227fd7afb41dcdc2db0f7203ac65477699181e5db4ad"
+      url "https://github.com/fluttercandies/dartq/releases/download/v0.1.41/dartq-0.1.41-linux-x86_64.tar.gz"
+      sha256 "4ddd9419110d8b9ce2aa13f4f82b998c286de3f7c3d29192f058c1f7dacbee64"
     end
   end
 
