@@ -1,7 +1,7 @@
 class Lon < Formula
   desc "Compact, canonical, lossless JSON codec for AI-first data exchange"
   homepage "https://github.com/fluttercandies/lon"
-  url "https://github.com/fluttercandies/lon/releases/download/rust-v0.1.0/lon-0.1.0-aarch64-apple-darwin.tar.gz"
+  url "https://github.com/fluttercandies/lon/releases/download/rust-v2.0.0/lon-2.0.0-aarch64-apple-darwin.tar.gz"
   license "BSD-3-Clause"
 
   livecheck do
@@ -11,25 +11,25 @@ class Lon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fluttercandies/lon/releases/download/rust-v0.1.0/lon-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a7e649c4c045802ecf3844ee7c09bbac85f743f076772686685e1e07a59a136d"
+      url "https://github.com/fluttercandies/lon/releases/download/rust-v2.0.0/lon-2.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "feb9f99a6db6a659b32606f8384b8aaae7446a92a1a158770f16de9eb0d8dbff"
     end
 
     on_intel do
-      url "https://github.com/fluttercandies/lon/releases/download/rust-v0.1.0/lon-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4569c9d0c3643c2c3ac73ad4e681bc6c562dc48440bffa469b0aa623c7e2d494"
+      url "https://github.com/fluttercandies/lon/releases/download/rust-v2.0.0/lon-2.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "376d86138f884f41c4df7edd6f0d12d3073aacaa4a079d516a2fa6b431a5e91a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fluttercandies/lon/releases/download/rust-v0.1.0/lon-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "50ea550e3bb8beb2e247782b7d0768af46a886d17b50f858b019b46032cc90bd"
+      url "https://github.com/fluttercandies/lon/releases/download/rust-v2.0.0/lon-2.0.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f50f1789c03ceb43e9ed088fc1ca1d9fb83ff2fa5ee85d8ae2fc850f26b450e6"
     end
 
     on_intel do
-      url "https://github.com/fluttercandies/lon/releases/download/rust-v0.1.0/lon-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "688bdb31c764acae3e0b0bda548a82ae7e2ea3406789be4eba7694a714958ddd"
+      url "https://github.com/fluttercandies/lon/releases/download/rust-v2.0.0/lon-2.0.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0be87cb74a62a5dc3897eec2b57e2ea6725ee40290f0fe7f8268002250a7986d"
     end
   end
 
